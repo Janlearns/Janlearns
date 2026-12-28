@@ -10,10 +10,7 @@
   <img src="https://www.gitskins.com/api/section/metro-about?username=janlearns&mode=dark&v=2026-11-11" width="100%" alt="About Rayzan Fazri Ramdany: I am an Informatics undergraduate at Universitas Jenderal Achmad Yani, passionate about Artificial Intelligence, Machine Learning, and Data Science. Through han" />
 </picture>
 
-<a href="https://janlearns.github.io/Janlearns/"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="img/tree-light.svg" />
-  <img src="img/tree-dark.svg" width="100%" alt="Project tree: 41 projects on five branches. Click to open the interactive version." />
-</picture></a>
+<a href="https://janlearns.github.io/Janlearns/#gh-dark-mode-only"><img src="img/tree-dark.svg#gh-dark-mode-only" width="100%" alt="Project tree: 41 projects on five branches. Click to open the interactive version." /></a><a href="https://janlearns.github.io/Janlearns/#gh-light-mode-only"><img src="img/tree-light.svg#gh-light-mode-only" width="100%" alt="Project tree: 41 projects on five branches. Click to open the interactive version." /></a>
 
 <sub>Every branch is a category; every fruit is one of my projects. <a href="https://janlearns.github.io/Janlearns/">Open the interactive tree</a> to zoom in.</sub>
 
