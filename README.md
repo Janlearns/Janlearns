@@ -10,86 +10,67 @@
   <img src="https://www.gitskins.com/api/section/metro-about?username=janlearns&mode=dark&v=2026-11-11" width="100%" alt="About Rayzan Fazri Ramdany: I am an Informatics undergraduate at Universitas Jenderal Achmad Yani, passionate about Artificial Intelligence, Machine Learning, and Data Science. Through han" />
 </picture>
 
-## 📁 Projects
+<sub>Every folder is a line; every stop is one of my projects.</sub>
+
+<a href="https://github.com/stars/Janlearns/lists/ai-llm-apps"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/line-ai-llm-apps-light.svg" /><img src="img/projects/line-ai-llm-apps-dark.svg" width="100%" alt="AI &amp; LLM Apps, 7 stops" /></picture></a>
 
 <details open>
-<summary><b>🤖 AI &amp; LLM Apps</b> (7)</summary>
+<summary><sub>Show all 7 stops</sub></summary>
 
-| Project | Description |
-|---|---|
-| [ContextFlow AI](https://github.com/Janlearns/contextflow_ai_fine_tuning) | Enterprise knowledge assistant built on a fine-tuned LLM |
-| [SmartShopper Assistant](https://github.com/Janlearns/SmartShopper_Assistant) | Shopping AI agent with Google ADK and RAG |
-| [SmartSplit Bill AI](https://github.com/Janlearns/SmartSplit_Bill_AI) | Reads receipt photos with Gemini and splits the bill |
-| [Intelligent Customer Assistant](https://github.com/Janlearns/Intellijent_assistant) | RAG customer support chatbot using Llama 3.1 on Groq |
-| [Fashion AI Chatbot](https://github.com/Janlearns/Chatbot_outfit_langchain) | Desktop chatbot over PDF fashion catalogs with LangChain and Ollama |
-| [Poverty Analysis RAG](https://github.com/Janlearns/RAG_untuk_tingkat_kemiskinan_di_indonesia) | RAG chatbot on socio-economic factors of poverty in Indonesia |
-| [TokenScope](https://github.com/Janlearns/TokenScope) | Command-line AI content creator with token experiments |
+<a href="https://github.com/Janlearns/contextflow_ai_fine_tuning"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-contextflow_ai_fine_tuning-light.svg" /><img src="img/projects/card-contextflow_ai_fine_tuning-dark.svg" width="49%" alt="ContextFlow AI: Enterprise knowledge assistant built on a fine-tuned LLM" /></picture></a> <a href="https://github.com/Janlearns/SmartShopper_Assistant"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-SmartShopper_Assistant-light.svg" /><img src="img/projects/card-SmartShopper_Assistant-dark.svg" width="49%" alt="SmartShopper Assistant: Shopping AI agent with Google ADK and RAG" /></picture></a>
+<a href="https://github.com/Janlearns/SmartSplit_Bill_AI"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-SmartSplit_Bill_AI-light.svg" /><img src="img/projects/card-SmartSplit_Bill_AI-dark.svg" width="49%" alt="SmartSplit Bill AI: Reads receipt photos with Gemini and splits the bill" /></picture></a> <a href="https://github.com/Janlearns/Intellijent_assistant"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Intellijent_assistant-light.svg" /><img src="img/projects/card-Intellijent_assistant-dark.svg" width="49%" alt="Customer Assistant: RAG customer support chatbot using Llama 3.1 on Groq" /></picture></a>
+<a href="https://github.com/Janlearns/Chatbot_outfit_langchain"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Chatbot_outfit_langchain-light.svg" /><img src="img/projects/card-Chatbot_outfit_langchain-dark.svg" width="49%" alt="Fashion AI Chatbot: Desktop chatbot over PDF fashion catalogs with LangChain and Ollama" /></picture></a> <a href="https://github.com/Janlearns/RAG_untuk_tingkat_kemiskinan_di_indonesia"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-RAG_untuk_tingkat_kemiskinan_di_indonesia-light.svg" /><img src="img/projects/card-RAG_untuk_tingkat_kemiskinan_di_indonesia-dark.svg" width="49%" alt="Poverty Analysis RAG: RAG chatbot on socio-economic factors of poverty in Indonesia" /></picture></a>
+<a href="https://github.com/Janlearns/TokenScope"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-TokenScope-light.svg" /><img src="img/projects/card-TokenScope-dark.svg" width="49%" alt="TokenScope: Command-line AI content creator with token experiments" /></picture></a>
 
 </details>
+
+<a href="https://github.com/stars/Janlearns/lists/nlp-research"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/line-nlp-research-light.svg" /><img src="img/projects/line-nlp-research-dark.svg" width="100%" alt="NLP &amp; Research, 4 stops" /></picture></a>
 
 <details open>
-<summary><b>🧠 NLP &amp; Research</b> (4)</summary>
+<summary><sub>Show all 4 stops</sub></summary>
 
-| Project | Description |
-|---|---|
-| [Cyberbullying Detection](https://github.com/Janlearns/Cyberbullying_Detection_dari_komentar_youtube_konten) | IndoBERT on Indonesian YouTube comments, tested on external data |
-| [CekFakta](https://github.com/Janlearns/Information-_detection) | Evidence-based claim checking with transformers and OCR |
-| [Multimodal MHD](https://github.com/Janlearns/multimodal-mhd) | Mental health disorder detection from text and synthetic images |
-| [Indonesian NER](https://github.com/Janlearns/NER_indonesia) | Named entity recognition with multilingual BERT |
+<a href="https://github.com/Janlearns/Cyberbullying_Detection_dari_komentar_youtube_konten"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Cyberbullying_Detection_dari_komentar_youtube_konten-light.svg" /><img src="img/projects/card-Cyberbullying_Detection_dari_komentar_youtube_konten-dark.svg" width="49%" alt="Cyberbullying Detection: IndoBERT on Indonesian YouTube comments, tested on external data" /></picture></a> <a href="https://github.com/Janlearns/Information-_detection"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Information-_detection-light.svg" /><img src="img/projects/card-Information-_detection-dark.svg" width="49%" alt="CekFakta: Evidence-based claim checking with transformers and OCR" /></picture></a>
+<a href="https://github.com/Janlearns/multimodal-mhd"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-multimodal-mhd-light.svg" /><img src="img/projects/card-multimodal-mhd-dark.svg" width="49%" alt="Multimodal MHD: Mental health disorder detection from text and synthetic images" /></picture></a> <a href="https://github.com/Janlearns/NER_indonesia"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-NER_indonesia-light.svg" /><img src="img/projects/card-NER_indonesia-dark.svg" width="49%" alt="Indonesian NER: Named entity recognition with multilingual BERT" /></picture></a>
 
 </details>
 
-<details>
-<summary><b>📊 Machine Learning</b> (9)</summary>
+<a href="https://github.com/stars/Janlearns/lists/machine-learning"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/line-machine-learning-light.svg" /><img src="img/projects/line-machine-learning-dark.svg" width="100%" alt="Machine Learning, 9 stops" /></picture></a>
 
-| Project | Description |
-|---|---|
-| [Delivery Cost Prediction](https://github.com/Janlearns/Take_home_test_rayzan) | Delivery cost prediction with machine learning and deep learning |
-| [Telecom Churn Prediction](https://github.com/Janlearns/ChurnPrediction) | End-to-end customer churn pipeline |
-| [Bank Churn Prediction](https://github.com/Janlearns/bank_churn_data_prediction) | Predicts which bank customers are likely to leave |
-| [Movie Recommendation System](https://github.com/Janlearns/recomendation_system) | Content-based and collaborative filtering |
-| [House Price Prediction](https://github.com/Janlearns/HousePricePrediction) | House price regression |
-| [Car Price Prediction](https://github.com/Janlearns/CarPricePrediction) | Car price regression |
-| [Laptop Price Prediction](https://github.com/Janlearns/LaptopPricePrediction) | Laptop price regression |
-| [Handphone Price Prediction](https://github.com/Janlearns/HandPhonePricePrediction) | Mobile phone price regression |
-| [Hand Number Prediction](https://github.com/Janlearns/NumberingHandPrediction) | Hand number recognition with MediaPipe and TensorFlow |
+<details>
+<summary><sub>Show all 9 stops</sub></summary>
+
+<a href="https://github.com/Janlearns/Take_home_test_rayzan"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Take_home_test_rayzan-light.svg" /><img src="img/projects/card-Take_home_test_rayzan-dark.svg" width="49%" alt="Delivery Cost Prediction: Delivery cost prediction with machine learning and deep learning" /></picture></a> <a href="https://github.com/Janlearns/ChurnPrediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-ChurnPrediction-light.svg" /><img src="img/projects/card-ChurnPrediction-dark.svg" width="49%" alt="Telecom Churn Prediction: End-to-end customer churn pipeline" /></picture></a>
+<a href="https://github.com/Janlearns/bank_churn_data_prediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-bank_churn_data_prediction-light.svg" /><img src="img/projects/card-bank_churn_data_prediction-dark.svg" width="49%" alt="Bank Churn Prediction: Predicts which bank customers are likely to leave" /></picture></a> <a href="https://github.com/Janlearns/recomendation_system"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-recomendation_system-light.svg" /><img src="img/projects/card-recomendation_system-dark.svg" width="49%" alt="Movie Recommendation: Content-based and collaborative filtering" /></picture></a>
+<a href="https://github.com/Janlearns/HousePricePrediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-HousePricePrediction-light.svg" /><img src="img/projects/card-HousePricePrediction-dark.svg" width="49%" alt="House Price Prediction: House price regression" /></picture></a> <a href="https://github.com/Janlearns/CarPricePrediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-CarPricePrediction-light.svg" /><img src="img/projects/card-CarPricePrediction-dark.svg" width="49%" alt="Car Price Prediction: Car price regression" /></picture></a>
+<a href="https://github.com/Janlearns/LaptopPricePrediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-LaptopPricePrediction-light.svg" /><img src="img/projects/card-LaptopPricePrediction-dark.svg" width="49%" alt="Laptop Price Prediction: Laptop price regression" /></picture></a> <a href="https://github.com/Janlearns/HandPhonePricePrediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-HandPhonePricePrediction-light.svg" /><img src="img/projects/card-HandPhonePricePrediction-dark.svg" width="49%" alt="Phone Price Prediction: Mobile phone price regression" /></picture></a>
+<a href="https://github.com/Janlearns/NumberingHandPrediction"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-NumberingHandPrediction-light.svg" /><img src="img/projects/card-NumberingHandPrediction-dark.svg" width="49%" alt="Hand Number Prediction: Hand number recognition with MediaPipe and TensorFlow" /></picture></a>
 
 </details>
 
-<details>
-<summary><b>💻 Web, Apps &amp; Games</b> (4)</summary>
+<a href="https://github.com/stars/Janlearns/lists/web-apps-games"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/line-web-apps-games-light.svg" /><img src="img/projects/line-web-apps-games-dark.svg" width="100%" alt="Web, Apps &amp; Games, 4 stops" /></picture></a>
 
-| Project | Description |
-|---|---|
-| [Globe File Explorer](https://github.com/Janlearns/GLobe) | Windows desktop app that shows files as a 3D globe |
-| [Portfolio](https://github.com/Janlearns/Portofolio) | Personal website built with Vite, React and TypeScript |
-| [NPC Maze Solver](https://github.com/Janlearns/NPC_maze_project) | NPC that learns to solve mazes with Q-learning |
-| [Lapak Belajar](https://github.com/Janlearns/Lapak_belajar) | Static website built with HTML and JavaScript |
+<details>
+<summary><sub>Show all 4 stops</sub></summary>
+
+<a href="https://github.com/Janlearns/GLobe"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-GLobe-light.svg" /><img src="img/projects/card-GLobe-dark.svg" width="49%" alt="Globe File Explorer: Windows desktop app that shows files as a 3D globe" /></picture></a> <a href="https://github.com/Janlearns/Portofolio"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Portofolio-light.svg" /><img src="img/projects/card-Portofolio-dark.svg" width="49%" alt="Portfolio: Personal website built with Vite, React and TypeScript" /></picture></a>
+<a href="https://github.com/Janlearns/NPC_maze_project"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-NPC_maze_project-light.svg" /><img src="img/projects/card-NPC_maze_project-dark.svg" width="49%" alt="NPC Maze Solver: NPC that learns to solve mazes with Q-learning" /></picture></a> <a href="https://github.com/Janlearns/Lapak_belajar"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Lapak_belajar-light.svg" /><img src="img/projects/card-Lapak_belajar-dark.svg" width="49%" alt="Lapak Belajar: Static website built with HTML and JavaScript" /></picture></a>
 
 </details>
 
-<details>
-<summary><b>📚 Learning &amp; Coursework</b> (17)</summary>
+<a href="https://github.com/stars/Janlearns/lists/learning-coursework"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/line-learning-coursework-light.svg" /><img src="img/projects/line-learning-coursework-dark.svg" width="100%" alt="Learning &amp; Coursework, 17 stops" /></picture></a>
 
-| Project | Description |
-|---|---|
-| [DNN, CNN and RNN-LSTM](https://github.com/Janlearns/DNN_CNN_and_RNN-LSTM) | Deep learning architecture experiments |
-| [Shakespearean Text Generator](https://github.com/Janlearns/RNN_project) | Text generation with an RNN |
-| [CNN](https://github.com/Janlearns/CNN-Convolutional-Neural-Network-) | Convolutional neural network notes and implementation |
-| [MLP](https://github.com/Janlearns/MLP-Multilayer-Perceptron-) | Multilayer perceptron basics |
-| [Random Forest](https://github.com/Janlearns/Random-Forest) | Random forest basics |
-| [Decision Tree Tutorial](https://github.com/Janlearns/Decision_tree_tutorial) | Decision trees with scikit-learn |
-| [Categorical Encoding](https://github.com/Janlearns/Encoder) | Categorical feature encoding techniques |
-| [Overfitting and Underfitting](https://github.com/Janlearns/Overfitting-and-Underfitting) | Notes on model fit |
-| [NLP and LLM](https://github.com/Janlearns/NLP_and_LLM) | NLP and LLM notebooks |
-| [Bootcamp](https://github.com/Janlearns/Bootcamp) | Data science bootcamp notebooks |
-| [Dibimbing](https://github.com/Janlearns/DiBimbing) | Dibimbing bootcamp projects |
-| [PyTorch Practice](https://github.com/Janlearns/belajar) | PyTorch practice |
-| [Study Materials](https://github.com/Janlearns/Materi) | Machine learning study notes |
-| [Digital Image Processing](https://github.com/Janlearns/pengolahan-citra-digital) | Image processing app in C# |
-| [Java Practicum](https://github.com/Janlearns/Prak-IMPL-Rayzan_fazri_ramdany) | Java coursework |
-| [IPL Group Project](https://github.com/Janlearns/tubes_ipl_kelompok_4) | Group final project in Java |
-| [Multimedia Systems](https://github.com/Janlearns/sismul) | Final project in Adobe Animate |
+<details>
+<summary><sub>Show all 17 stops</sub></summary>
+
+<a href="https://github.com/Janlearns/DNN_CNN_and_RNN-LSTM"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-DNN_CNN_and_RNN-LSTM-light.svg" /><img src="img/projects/card-DNN_CNN_and_RNN-LSTM-dark.svg" width="49%" alt="DNN, CNN and RNN-LSTM: Deep learning architecture experiments" /></picture></a> <a href="https://github.com/Janlearns/RNN_project"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-RNN_project-light.svg" /><img src="img/projects/card-RNN_project-dark.svg" width="49%" alt="Shakespeare Generator: Text generation with an RNN" /></picture></a>
+<a href="https://github.com/Janlearns/CNN-Convolutional-Neural-Network-"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-CNN-Convolutional-Neural-Network--light.svg" /><img src="img/projects/card-CNN-Convolutional-Neural-Network--dark.svg" width="49%" alt="CNN: Convolutional neural network notes and implementation" /></picture></a> <a href="https://github.com/Janlearns/MLP-Multilayer-Perceptron-"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-MLP-Multilayer-Perceptron--light.svg" /><img src="img/projects/card-MLP-Multilayer-Perceptron--dark.svg" width="49%" alt="MLP: Multilayer perceptron basics" /></picture></a>
+<a href="https://github.com/Janlearns/Random-Forest"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Random-Forest-light.svg" /><img src="img/projects/card-Random-Forest-dark.svg" width="49%" alt="Random Forest: Random forest basics" /></picture></a> <a href="https://github.com/Janlearns/Decision_tree_tutorial"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Decision_tree_tutorial-light.svg" /><img src="img/projects/card-Decision_tree_tutorial-dark.svg" width="49%" alt="Decision Tree Tutorial: Decision trees with scikit-learn" /></picture></a>
+<a href="https://github.com/Janlearns/Encoder"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Encoder-light.svg" /><img src="img/projects/card-Encoder-dark.svg" width="49%" alt="Categorical Encoding: Categorical feature encoding techniques" /></picture></a> <a href="https://github.com/Janlearns/Overfitting-and-Underfitting"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Overfitting-and-Underfitting-light.svg" /><img src="img/projects/card-Overfitting-and-Underfitting-dark.svg" width="49%" alt="Over and Underfitting: Notes on model fit" /></picture></a>
+<a href="https://github.com/Janlearns/NLP_and_LLM"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-NLP_and_LLM-light.svg" /><img src="img/projects/card-NLP_and_LLM-dark.svg" width="49%" alt="NLP and LLM: NLP and LLM notebooks" /></picture></a> <a href="https://github.com/Janlearns/Bootcamp"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Bootcamp-light.svg" /><img src="img/projects/card-Bootcamp-dark.svg" width="49%" alt="Bootcamp: Data science bootcamp notebooks" /></picture></a>
+<a href="https://github.com/Janlearns/DiBimbing"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-DiBimbing-light.svg" /><img src="img/projects/card-DiBimbing-dark.svg" width="49%" alt="Dibimbing: Dibimbing bootcamp projects" /></picture></a> <a href="https://github.com/Janlearns/belajar"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-belajar-light.svg" /><img src="img/projects/card-belajar-dark.svg" width="49%" alt="PyTorch Practice: PyTorch practice" /></picture></a>
+<a href="https://github.com/Janlearns/Materi"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Materi-light.svg" /><img src="img/projects/card-Materi-dark.svg" width="49%" alt="Study Materials: Machine learning study notes" /></picture></a> <a href="https://github.com/Janlearns/pengolahan-citra-digital"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-pengolahan-citra-digital-light.svg" /><img src="img/projects/card-pengolahan-citra-digital-dark.svg" width="49%" alt="Image Processing: Image processing app in C#" /></picture></a>
+<a href="https://github.com/Janlearns/Prak-IMPL-Rayzan_fazri_ramdany"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-Prak-IMPL-Rayzan_fazri_ramdany-light.svg" /><img src="img/projects/card-Prak-IMPL-Rayzan_fazri_ramdany-dark.svg" width="49%" alt="Java Practicum: Java coursework" /></picture></a> <a href="https://github.com/Janlearns/tubes_ipl_kelompok_4"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-tubes_ipl_kelompok_4-light.svg" /><img src="img/projects/card-tubes_ipl_kelompok_4-dark.svg" width="49%" alt="IPL Group Project: Group final project in Java" /></picture></a>
+<a href="https://github.com/Janlearns/sismul"><picture><source media="(prefers-color-scheme: light)" srcset="img/projects/card-sismul-light.svg" /><img src="img/projects/card-sismul-dark.svg" width="49%" alt="Multimedia Systems: Final project in Adobe Animate" /></picture></a>
 
 </details>
 
