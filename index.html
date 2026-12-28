@@ -42,7 +42,7 @@ let x=0,y=0,k=1,min=.2,raf=0,cur=-1;
 // Terapkan posisi kamera ke gambar
 const put=()=>{cam.setAttribute('transform',`translate(${x} ${y}) scale(${k})`);v.style.setProperty('--s',1/k);v.classList.toggle('near',k>=1.15)};
 // Hitung kamera agar sebuah kotak pas di layar
-const frame=(a,b,c,d,top=76,bot=70)=>{const w=innerWidth,h=innerHeight-top-bot,z=Math.min((w-24)/(c-a),h/(d-b),3);return[w/2-(a+c)/2*z,top+h/2-(b+d)/2*z,z]};
+const frame=(a,b,c,d,top=document.querySelector('header').offsetHeight+4,bot=70)=>{const w=innerWidth,h=innerHeight-top-bot,z=Math.min((w-24)/(c-a),h/(d-b),3);return[w/2-(a+c)/2*z,top+h/2-(b+d)/2*z,z]};
 // Gerakkan kamera dengan halus ke posisi tujuan
 const fly=([X,Y,K])=>{cancelAnimationFrame(raf);if(still){x=X;y=Y;k=K;return put()}const w=innerWidth/2,h=innerHeight/2,x0=(w-x)/k,y0=(h-y)/k,x1=(w-X)/K,y1=(h-Y)/K,k0=k,t0=performance.now();
  const st=t=>{let p=Math.min(1,(t-t0)/650);p=1-(1-p)**3;k=k0*(K/k0)**p;x=w-(x0+(x1-x0)*p)*k;y=h-(y0+(y1-y0)*p)*k;put();if(p<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)};
